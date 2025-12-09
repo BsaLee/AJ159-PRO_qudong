@@ -1,0 +1,17 @@
+（Workaround for problems that occur when installing or opening）File Description
+
+Exegesis：
+1、If the DLL file is missing when you open the driver after installation, please install "If the DLL file is missing after installing and opening the driver (Microsoft VC++ Runtime Library Collection_2023.11.13)" to solve the problem.
+
+2、If the driver software cannot be recognized, please use the administrator to install and run "iot_driver", and reopen the driver software after installation.
+
+
+
+
+Do not download the driver installation package and open it directly, as running the software may cause problems. Please make sure to decompress the ZIP compressed file before using it.
+
+First decompress the ZIP compressed file, first decompress the ZIP compressed file, first decompress the ZIP compressed file!!!
+
+The above are all current versions, please download the corresponding driver version.
+
+The recommended installation path is to install to the default path. To avoid situations where it cannot be used after installation.
